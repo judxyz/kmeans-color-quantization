@@ -1,6 +1,6 @@
 # image-color-quantization
 
-**Project motivation:** This project is an implementation of the kmeans algorithm to perform image color quantization and reduce the colors in the image to a smaller (K) number of colors. This uses opencv to read the image, and is somewhat based on the cv2.kmeans() function.  Color quantization can serve several purposes, for example, to decrease the number of distinct colors in an image while preserving its overall visual appearance as closely as possible. This can be helpful in situations like hardware limitations on devices which can only display a limited number of colors, compressing an image's file size, or as an artistic/visual effect.
+**Project motivation:** This project implements kmeans algorithm for image color quantization, reducing the number of colors in an image to K while preserving its overall visual appearance. This is useful in situations like hardware limitations on devices with support for limited number of colors, image compression, or artistic/visual effect. Kmeans is also very parallelizable. 
 
 
 ### How to run:
